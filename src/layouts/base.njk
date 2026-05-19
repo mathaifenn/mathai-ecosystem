@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>
+    {% if title %}
+      {{ title }} | {{ site.name }}
+    {% else %}
+      {{ site.name }}
+    {% endif %}
+  </title>
+
+  {% if description %}
+  <meta name="description" content="{{ description }}">
+  {% endif %}
+
+  <link rel="stylesheet" href="/assets/css/core.css">
+
+  {% if theme %}
+  <link rel="stylesheet" href="{{ theme }}">
+  {% endif %}
+</head>
+
+<body>
+
+  <header class="site-header">
+
+    <nav class="ecosystem-nav">
+
+      <a href="/mathai/">
+        Mathai
+      </a>
+
+      <a href="/walkright/">
+        WalkRight
+      </a>
+
+      <a href="https://talkshop.in">
+        TalkShop
+      </a>
+
+    </nav>
+
+  </header>
+
+  <main class="page-content">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+
+    <p>
+      A reflective ecosystem exploring learning, clarity,
+      flourishing, community, and human meaning.
+    </p>
+
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+/* --- The Grey Palette Variables --- */
+:root {
+  --bg-deep: #0a0a0a;     /* Header */
+  --bg-charcoal: #1a1a1a; /* Sidebar */
+  --bg-near-black: #111111; /* Main Content */
+  --text-main: #e8e6e3;   /* Off-White */
+  --text-muted: #b8b5b0;  /* Soft Grey */
+  --accent-gold: #d4af37; /* Identity Anchor */
+}
+
+/* --- The Earth & Blade Typography --- */
+
+/* Load fonts from Google (Vama Marga choice: Faustina & Vollkorn) */
+@import url('https://fonts.googleapis.com/css2?family=Faustina:ital,wght@0,400;0,700;1,400&family=Vollkorn:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* The Foundation: Vollkorn for the Body */
+body {
+  background-color: var(--bg-near-black);
+  color: var(--text-main);
+  font-family: 'Vollkorn', serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* The Blade: Faustina for the Headers */
+h1, h2, h3, .intervention-text {
+  font-family: 'Faustina', serif;
+  font-weight: 700;
+  color: var(--accent-gold);
+  letter-spacing: -0.02em; /* Sharpening the "Bite" */
+}
+
+/* The Sidebar: Dark Charcoal background */
+aside, .sidebar {
+  background-color: var(--bg-charcoal);
+  font-family: 'Faustina', serif; /* UI elements should be sharp */
+}
+
+/* The Interaction: Call to Action buttons */
+button, .cta {
+  font-family: 'Faustina', serif;
+  font-weight: 700;
+  text-transform: uppercase;
+}
